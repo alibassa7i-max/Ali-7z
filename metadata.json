@@ -1,0 +1,6 @@
+{
+  "name": "Écho SMS",
+  "description": "Application de messagerie SMS Android complète pour recevoir, lire et envoyer de vrais SMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

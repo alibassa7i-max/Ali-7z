@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Écho SMS</string>
+    <string name="inbox_title">Messages</string>
+    <string name="search_placeholder">Rechercher un contact ou un message…</string>
+    <string name="filter_all">Tous</string>
+    <string name="filter_unread">Non lus</string>
+    <string name="new_message">Nouveau message</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="default_sms_banner_title">Définir comme app SMS par défaut</string>
+    <string name="default_sms_banner_subtitle">Active la suppression, le marquage comme lu et la réception directe.</string>
+    <string name="default_sms_cta">Définir</string>
+    <string name="empty_inbox_title">Aucun SMS pour le moment</string>
+    <string name="empty_inbox_subtitle">Vos nouveaux SMS apparaîtront ici instantanément dès leur réception.</string>
+    <string name="empty_unread_title">Aucun message non lu</string>
+    <string name="empty_unread_subtitle">Vous êtes à jour dans toutes vos conversations.</string>
+    <string name="permission_title">Recevez et envoyez vos SMS en temps réel</string>
+    <string name="permission_subtitle">Pour fonctionner comme une vraie messagerie Android, Écho SMS a besoin d\'accéder à vos SMS et notifications.</string>
+    <string name="permission_cta">Autoriser l\'accès SMS</string>
+    <string name="permission_settings_cta">Ouvrir les paramètres</string>
+    <string name="composer_placeholder">Écrire un SMS…</string>
+    <string name="send_content_description">Envoyer le SMS</string>
+    <string name="recipient_label">Numéro ou nom du contact</string>
+    <string name="recipient_placeholder">Ex. +33 6 12 34 56 78</string>
+    <string name="start_conversation">Démarrer la conversation</string>
+    <string name="notification_channel_name">Messages SMS reçus</string>
+    <string name="notification_channel_desc">Notifications en temps réel lors de la réception d\'un nouveau SMS</string>
+    <string name="notification_reply">Répondre</string>
+    <string name="notification_mark_read">Marquer comme lu</string>
+    <string name="status_sending">Envoi…</string>
+    <string name="status_sent">Envoyé</string>
+    <string name="status_delivered">Reçu</string>
+    <string name="status_failed">Échec de l\'envoi</string>
+    <string name="default_app_required_for_modify">Définissez Écho SMS comme application SMS par défaut pour modifier ou supprimer l\'historique système.</string>
+</resources>
